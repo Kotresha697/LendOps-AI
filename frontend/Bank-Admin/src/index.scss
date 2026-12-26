@@ -1,0 +1,103 @@
+:root {
+  --ink:#11273e; --muted:#576b80; --accent:#00766d; --on-accent:white;
+  --line:#dce4eb; --canvas:#f3f6f9; --surface:#fff; --lo-soft:#e2f5f1;
+  --lo-danger:#b83342; --lo-warn:#955700;
+}
+:root[data-theme=dark] {
+  color-scheme:dark;
+  --ink:#edf5ff; --muted:#a6b6c8; --accent:#59daca; --on-accent:#082d32;
+  --line:#304358; --canvas:#101b28; --surface:#192939; --lo-soft:#123e40;
+  --lo-danger:#ff9aa6; --lo-warn:#ffca72;
+}
+* {box-sizing:border-box}
+body {margin:0; background:var(--canvas);color:var(--ink);font:14px/1.5 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+a {color:var(--accent);text-decoration:none}
+button,input,select,textarea {font:inherit;color:inherit}
+button {background:none;border:0;cursor:pointer}
+button:disabled {cursor:not-allowed;opacity:.6}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible {outline:3px solid #2baca5;outline-offset:2px}
+h1,h2,h3,h4 {line-height:1.24;letter-spacing:-.025em}
+h1 {font-size:clamp(24px,2.3vw,32px);margin:0 0 18px}
+h2 {font-size:18px}
+.lo-shell {--rail:246px}
+.lo-stage {margin-left:var(--rail);min-width:0}
+.lo-sidebar {position:fixed;inset:0 auto 0 0;background:#0b2137;color:white;width:var(--rail);display:flex;flex-direction:column;z-index:40}
+.lo-brand {display:flex;align-items:center;font-size:22px;font-weight:700;letter-spacing:-.04em;color:white;min-height:68px;padding:0 21px}
+.lo-brand img {width:33px;margin-right:10px}
+.lo-brand b {color:#5ce0cd}
+.lo-sidebar .lo-brand {border-bottom:1px solid #ffffff1a}
+.lo-sidebar nav {padding:0 12px 20px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#294562 transparent}
+.lo-sidebar h2,.lo-intro small {text-transform:uppercase;font-size:10px;letter-spacing:.12em;color:#94adc3;font-weight:700;margin:23px 12px 9px}
+.lo-sidebar nav a,.lo-sidebar nav button {display:flex;align-items:center;gap:11px;color:#cddaea;font-weight:500;font-size:13.5px;border-radius:7px;width:100%;padding:10px 12px;line-height:20px;margin:2px 0}
+.lo-sidebar nav b {background:#b94243;color:white;font-size:11px;min-width:20px;text-align:center;margin-left:auto;border-radius:7px}
+.lo-sidebar nav :is(a,button):hover {background:#173751;color:white}
+.lo-sidebar nav a.active {background:#096863;color:white;box-shadow:inset 3px 0 #50d8c3}
+.lo-sidebar svg,.lo-bar svg {flex-shrink:0}
+.lo-bar {height:68px;display:flex;align-items:center;gap:15px;padding:0 clamp(16px,2vw,34px);background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+.lo-ico,.lo-launch,.lo-who,.lo-btn,.lo-crumb,.lo-tools,.lo-popover a,.lo-popover button {display:inline-flex;align-items:center;gap:9px}
+.lo-ico,.lo-launch,.lo-btn {border-radius:8px;justify-content:center;min-height:36px;position:relative}
+.lo-ico {width:36px;flex-shrink:0}
+.lo-ico:hover,.lo-popover a:hover,.lo-popover button:hover {background:var(--canvas);color:var(--accent)}
+.lo-ico i {position:absolute;width:9px;height:9px;background:#df5b4f;border:2px solid var(--surface);border-radius:50%;right:7px;top:6px}
+.lo-launch {background:var(--lo-soft);color:var(--accent);font-weight:650;font-size:13px;padding:0 13px}
+.lo-launch:hover,.lo-who:hover span {box-shadow:0 0 0 1px var(--accent)}
+.lo-crumb {color:var(--muted);font-size:13px}
+.lo-crumb a {color:inherit}
+.lo-crumb a:hover {color:var(--accent)}
+.lo-crumb strong {color:var(--ink);font-weight:600}
+.lo-tools {margin-left:auto;position:relative}
+.lo-who {padding:0 0 0 16px;margin-left:4px;border-left:1px solid var(--line);font-size:13px;font-weight:600;text-align:left}
+.lo-who span {background:#143d57;color:white;display:grid;place-items:center;width:35px;height:35px;border-radius:50%;font-size:12px}
+.lo-who div {max-width:130px;overflow:hidden;text-overflow:ellipsis}
+.lo-who small {display:block;color:var(--muted);font-weight:400;font-size:11px}
+.lo-popover {position:absolute;top:calc(100% + 12px);right:0;width:min(232px,calc(100vw - 32px));max-height:75vh;overflow:auto;padding:7px;border:1px solid var(--line);box-shadow:0 16px 35px #021e391c;background:var(--surface);border-radius:12px;overflow-wrap:anywhere}
+.lo-popover strong,.lo-popover p {display:block;padding:9px 11px;margin:0}
+.lo-popover strong {border-bottom:1px solid var(--line);margin-bottom:5px}
+.lo-popover a,.lo-popover button {width:100%;border-radius:6px;color:var(--ink);padding:10px 11px;text-align:left}
+.lo-agents {left:0}
+.lo-feed {width:min(344px,calc(100vw - 32px))}
+.lo-feed small {color:var(--muted);display:block}
+.lo-main {padding:clamp(16px,2.2vw,36px);max-width:1800px;margin:auto}
+.lo-card {border:1px solid var(--line);border-radius:13px;background:var(--surface);padding:22px;min-width:0;box-shadow:0 2px 3px #0c284504}
+.lo-info {max-width:600px}
+.lo-info p,.lo-signin form p {color:var(--muted)}
+.lo-info label {display:block;padding:15px 0;border-top:1px solid var(--line)}
+.lo-info input {accent-color:var(--accent)}
+.lo-btn {background:var(--surface);border:1px solid var(--line);padding:8px 14px;font-size:13px;font-weight:600;color:var(--ink)}
+.lo-btn:hover {border-color:var(--accent);color:var(--accent)}
+.lo-btn.lo-primary {background:var(--accent);color:var(--on-accent);border-color:transparent}
+.lo-primary:hover {filter:brightness(.93)}
+.lo-error {border:1px solid currentColor;color:var(--lo-danger);padding:12px 16px;border-radius:8px;margin:15px 0;overflow-wrap:anywhere}
+.lo-small,.lo-curtain {display:none}
+@media(min-width:961px) {
+  .lo-compact {--rail:74px}
+  .lo-compact .lo-sidebar :is(span,b,h2) {display:none}
+  .lo-compact .lo-sidebar section {margin-top:16px;padding-top:12px;border-top:1px solid #ffffff14}
+  .lo-compact .lo-sidebar nav :is(a,button) {justify-content:center}
+}
+@media(max-width:1140px) {
+  .lo-who div,.lo-crumb a,.lo-crumb svg {display:none}
+}
+@media(max-width:960px) {
+  .lo-wide,.lo-sidebar {display:none}
+  .lo-small,.lo-drawer .lo-sidebar {display:flex}
+  .lo-sidebar .lo-small {margin-left:auto}
+  .lo-stage {margin-left:0}
+  .lo-curtain {display:block;position:fixed;inset:0;background:#04182980;z-index:39}
+}
+@media(max-width:700px) {
+  .lo-tools,.lo-bar {gap:4px}
+  .lo-crumb {font-size:12px;margin-left:4px}
+  .lo-who {padding-left:7px}
+  .lo-who svg,.lo-launch span,.lo-launch svg:last-child {display:none}
+  .lo-launch {padding:0;width:36px}
+  .lo-agents {left:auto}
+}
+@media(max-width:450px) {
+  .lo-theme {display:none}
+  .lo-bar {padding:0 12px}
+}
+@media(max-height:840px) {
+  .lo-sidebar nav a,.lo-sidebar nav button {padding-block:7px}
+  .lo-sidebar h2 {margin-top:17px}
+}

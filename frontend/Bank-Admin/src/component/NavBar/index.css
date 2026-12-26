@@ -1,0 +1,18 @@
+.nav-title{
+    font-size: 1.125rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    transition: all 0.15s linear;
+
+}
+
+.nav-mar{
+    margin-right: 20px;
+    font-size: 10px;
+    padding:4px
+}
+
+.admin-nav-links { gap: 12px; margin-right: 20px; }
+.admin-nav-links a { color: #cbd5e1; font-size: 13px; text-decoration: none; }
+.admin-nav-links a:hover { color: #fff; }
+@media (max-width: 800px) { .admin-nav-links { display: none !important; } }

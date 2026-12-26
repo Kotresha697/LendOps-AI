@@ -1,0 +1,31 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local environment files and credentials
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Generated logs and local data
+*.log
+logs/
+*.pid
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+# Local overrides and legacy samples containing contact information
+frontend/Bank-Admin/url.env
+frontend/Bank-Admin/src/page/AllRequestPage/sampleData.js
+frontend/Bank-Admin/src/page/ReportPage/sample.json

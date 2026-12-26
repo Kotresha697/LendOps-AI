@@ -1,0 +1,15 @@
+{
+  "short_name": "LendOps AI",
+  "name": "LendOps AI Borrower Portal",
+  "icons": [
+    {
+      "src": "lendops.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0e253a",
+  "background_color": "#f4f7f8"
+}

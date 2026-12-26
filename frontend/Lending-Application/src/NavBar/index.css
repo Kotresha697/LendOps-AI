@@ -1,0 +1,16 @@
+.borrow-nav{background:#0e253a;color:white}
+.borrow-nav>div,.borrow-links,.borrow-brand{display:flex;align-items:center;gap:28px}
+.borrow-nav>div{max-width:1160px;padding:18px 28px;margin:auto}
+.borrow-nav a{color:inherit;text-decoration:none;font-weight:550}
+.borrow-nav a:hover{color:#78e0c6}
+.borrow-nav .borrow-brand{gap:10px;font-size:21px;font-weight:700;letter-spacing:-.04em;margin-right:auto}
+.borrow-nav button{padding:7px 12px;border:1px solid #4b6377;color:white;background:transparent}
+.borrow-nav .borrow-theme{font-size:22px;line-height:1;padding:7px 9px}
+.borrow-nav .borrow-menu{display:none}
+@media(max-width:760px){
+ .borrow-nav>div{gap:10px;flex-wrap:wrap;padding:15px}
+ .borrow-nav .borrow-menu{display:block}
+ .borrow-links{display:none;order:3;width:100%;align-items:stretch;gap:6px}
+ .borrow-links.visible{display:flex;flex-direction:column}
+ .borrow-links a{padding:10px}
+}
